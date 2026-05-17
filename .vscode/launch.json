@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot — Run",
+      "request": "launch",
+      "mainClass": "com.tuempresa.tuproyecto.TuProyectoApplication",
+      "projectName": "tu-proyecto",
+      "envFile": "${workspaceFolder}/.env.local",
+      "vmArgs": "-Dspring.profiles.active=local"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot — Debug",
+      "request": "launch",
+      "mainClass": "com.tuempresa.tuproyecto.TuProyectoApplication",
+      "projectName": "tu-proyecto",
+      "vmArgs": "-Dspring.profiles.active=local -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
+    }
+  ]
+}
